@@ -1,0 +1,6 @@
+{
+  "name": "proofvault-contracts",
+  "private": true,
+  "scripts": { "compile": "hardhat compile", "test": "hardhat test", "deploy:coston2": "hardhat run scripts/deploy.ts --network coston2" },
+  "devDependencies": { "@nomicfoundation/hardhat-toolbox": "^5.0.0", "dotenv": "^16.4.5", "hardhat": "^2.22.8", "ts-node": "^10.9.2", "typescript": "^5.5.4" }
+}
